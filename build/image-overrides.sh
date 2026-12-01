@@ -5,6 +5,7 @@ set -eoux pipefail
 # Use this for build steps that are unique to this particular image
 
 dnf install -y adwaita-mono-fonts \
+    cloud-init \
     just 
 # Apparently this needs to be done for non-RHEL EL in order to download images from Red Hat.
 # See https://access.redhat.com/articles/3116561
