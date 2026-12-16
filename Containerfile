@@ -49,7 +49,7 @@ COPY --from=ghcr.io/projectbluefin/common:latest@sha256:26cee9feb80fa28ba31e1936
 COPY tr-osforge/reusable_scripting /oci/tr-osforge
 
 # Base Image stage
-FROM quay.io/almalinuxorg/atomic-desktop-gnome:latest@sha256:44cbf5ff665d35e914c08f5f2df965a21048cd982c1fabf3a3773835272fd0d1
+FROM quay.io/almalinuxorg/atomic-desktop-gnome:latest@sha256:16afb1b38b171c2df0e105a0a450e8e600861a19c3bcc68011e20c43bfb31717
 
 
 ARG IMAGE_NAME
