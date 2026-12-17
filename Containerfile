@@ -43,7 +43,7 @@ COPY custom /custom
 # Copy from OCI containers to distinct subdirectories to avoid conflicts
 # Note: Renovate can automatically update these :latest tags to SHA-256 digests for reproducibility
 COPY --from=ghcr.io/ublue-os/brew:latest@sha256:76e03a8e391b7a333fa9a857ba930e9b8d95c674418db3d09888ce972382db88 /system_files /oci/brew
-COPY --from=ghcr.io/projectbluefin/common:latest@sha256:7f5c6f46803da21310db667c2b285d02a90060f8c6dabccd08f46ff463c9f0fd /system_files /oci/common
+COPY --from=ghcr.io/projectbluefin/common:latest@sha256:4847706d06b8580d11fe27208bf832a9379487dffafff0b3574a86c5dff748c7 /system_files /oci/common
 
 # Copy from submodule.  We put it under /oci for convenience
 COPY tr-osforge/reusable_scripting /oci/tr-osforge
